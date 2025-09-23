@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: 08d4551be3a534f869760ff9efdb3db1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5399578878048936367
+    second: City3_0
+  - first:
+      213: 5835493493016629149
+    second: City3_1
+  - first:
+      213: -2823607441515500686
+    second: City3_2
+  - first:
+      213: -1822924510342070872
+    second: City3_3
+  - first:
+      213: 1395003741226291648
+    second: City3_4
+  - first:
+      213: 3890984159810955584
+    second: City3_5
+  - first:
+      213: 470440474408447633
+    second: City3_6
+  - first:
+      213: -5004733629918238268
+    second: City3_7
+  - first:
+      213: -4937177759561832960
+    second: City3_8
+  - first:
+      213: 2690531408004704265
+    second: City3_9
+  - first:
+      213: -9035066979222501305
+    second: City3_10
+  - first:
+      213: -7503838421448264080
+    second: City3_11
+  - first:
+      213: 1101060309025771579
+    second: City3_12
+  - first:
+      213: 6755570209768317059
+    second: City3_13
+  - first:
+      213: 2552249355287539684
+    second: City3_14
+  - first:
+      213: 2927350729355122099
+    second: City3_15
+  - first:
+      213: 3346579440435805702
+    second: City3_16
+  - first:
+      213: -3193663251583355187
+    second: City3_17
+  - first:
+      213: -8740962370780469309
+    second: City3_18
+  - first:
+      213: 3995563620963795142
+    second: City3_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: City3_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 359
+        width: 75
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ed03d5e97d015b0800000000000000
+      internalID: -5399578878048936367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City3_1
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 359
+        width: 143
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f0c540a66dbf050800000000000000
+      internalID: 5835493493016629149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City3_2
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 359
+        width: 142
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ba157fdf780d8d0800000000000000
+      internalID: -2823607441515500686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City3_3
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 359
+        width: 105
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad35bce0dba3b6e0800000000000000
+      internalID: -1822924510342070872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City3_4
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 359
+        width: 151
+        height: 345
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c15228f28c0c5310800000000000000
+      internalID: 1395003741226291648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City3_5
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 359
+        width: 41
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04924306a7d8ff530800000000000000
+      internalID: 3890984159810955584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City3_6
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 359
+        width: 75
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ee4157e17578600800000000000000
+      internalID: 470440474408447633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City3_7
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 359
+        width: 109
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9a541a74d9b8ab0800000000000000
+      internalID: -5004733629918238268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City3_8
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 359
+        width: 101
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006ab586cfe9b7bb0800000000000000
+      internalID: -4937177759561832960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City3_9
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 359
+        width: 48
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 908e62f7f00b65520800000000000000
+      internalID: 2690531408004704265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City3_10
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 359
+        width: 70
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748c495c37efc9280800000000000000
+      internalID: -9035066979222501305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City3_11
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 359
+        width: 98
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 076f5a576b20dd790800000000000000
+      internalID: -7503838421448264080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City3_12
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 359
+        width: 75
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3053c37480c74f00800000000000000
+      internalID: 1101060309025771579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City3_13
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 359
+        width: 95
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380a370305b90cd50800000000000000
+      internalID: 6755570209768317059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City3_14
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 359
+        width: 6
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef222824496b6320800000000000000
+      internalID: 2552249355287539684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City3_15
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 359
+        width: 84
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b551348af900a820800000000000000
+      internalID: 2927350729355122099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City3_16
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 359
+        width: 146
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e3dc72540717e20800000000000000
+      internalID: 3346579440435805702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City3_17
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 359
+        width: 70
+        height: 347
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc6b7258134dda3d0800000000000000
+      internalID: -3193663251583355187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City3_18
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 359
+        width: 70
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7e29e090dd1b680800000000000000
+      internalID: -8740962370780469309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City3_19
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 359
+        width: 89
+        height: 314
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c04501a1f7137730800000000000000
+      internalID: 3995563620963795142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      City3_0: -5399578878048936367
+      City3_1: 5835493493016629149
+      City3_10: -9035066979222501305
+      City3_11: -7503838421448264080
+      City3_12: 1101060309025771579
+      City3_13: 6755570209768317059
+      City3_14: 2552249355287539684
+      City3_15: 2927350729355122099
+      City3_16: 3346579440435805702
+      City3_17: -3193663251583355187
+      City3_18: -8740962370780469309
+      City3_19: 3995563620963795142
+      City3_2: -2823607441515500686
+      City3_3: -1822924510342070872
+      City3_4: 1395003741226291648
+      City3_5: 3890984159810955584
+      City3_6: 470440474408447633
+      City3_7: -5004733629918238268
+      City3_8: -4937177759561832960
+      City3_9: 2690531408004704265
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
